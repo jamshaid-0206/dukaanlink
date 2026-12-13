@@ -1,0 +1,49 @@
+:root {
+  /* DukaanLink — classical editorial commerce. Mirrors tailwind.config.ts. */
+  --dl-white: #ffffff;
+  --dl-off-white: #f6f6f4;
+  --dl-charcoal: #242424;
+  --dl-grey: #777777;
+  --dl-brass: #5b29fc;
+  --dl-border: #e5e5e2;
+
+  --dl-bg-primary: var(--dl-white);
+  --dl-bg-secondary: var(--dl-off-white);
+  --dl-surface: var(--dl-white);
+  --dl-surface-muted: var(--dl-off-white);
+
+  --dl-ink-primary: var(--dl-charcoal);
+  --dl-ink-hover: #161616;
+  --dl-ink-secondary: var(--dl-grey);
+  --dl-ink-subtle: #a8a8a4;
+
+  --dl-accent: var(--dl-brass);
+  --dl-accent-hover: #9c7238;
+  --dl-accent-soft: #faf6ef;
+  --dl-accent-text: #7d5b2c;
+
+  --dl-border-subtle: #efefec;
+
+  /* Semantic states — used only for genuine status */
+  --dl-success-bg: #eef4f0;
+  --dl-success-text: #2f6b4f;
+  --dl-danger-bg: #faf0ee;
+  --dl-danger-text: #a23b32;
+  --dl-warning-bg: #faf4e8;
+  --dl-warning-text: #8a5a12;
+  --dl-info-bg: #f0f3f6;
+  --dl-info-text: #3a5670;
+
+  /* Typography */
+  --dl-font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --dl-font-display: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Motion */
+  --dl-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dl-dur-fast: 250ms;
+  --dl-dur: 350ms;
+  --dl-dur-slow: 450ms;
+
+  /* Layout */
+  --dl-header-h: 72px;
+}

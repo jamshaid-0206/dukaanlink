@@ -1,0 +1,19 @@
+{
+  "name": "dukaanlink",
+  "version": "0.2.0",
+  "private": true,
+  "description": "DukaanLink B2B Wholesale Grocery Marketplace Monorepo",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm -w @dukaanlink/web run dev",
+    "dev:api": "npm -w @dukaanlink/api run dev",
+    "build:shared": "npm -w @dukaanlink/shared run build",
+    "build:api": "npm -w @dukaanlink/api run build",
+    "build:web": "npm -w @dukaanlink/web run build",
+    "build": "npm run build:shared && npm run build:api && npm run build:web",
+    "typecheck": "npm -w @dukaanlink/shared run typecheck && npm -w @dukaanlink/api run typecheck && npm -w @dukaanlink/web run typecheck"
+  }
+}

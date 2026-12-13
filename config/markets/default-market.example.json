@@ -1,0 +1,54 @@
+{
+  "marketCode": "LOCAL_MARKET_TBD",
+  "name": {
+    "en": "Local Wholesale Market (Configurable)",
+    "ur": "مقامی ہول سیل مارکیٹ (قابلِ ترتیب)"
+  },
+  "city": {
+    "en": "Target Commercial City",
+    "ur": "منتخب تجارتی شہر"
+  },
+  "countryCode": "PK",
+  "currency": {
+    "code": "PKR",
+    "symbol": "PKR",
+    "minorUnit": 2
+  },
+  "timezone": "Asia/Karachi",
+  "defaultLocale": "en",
+  "supportedLocales": ["en", "ur"],
+  "serviceZones": [
+    {
+      "code": "ZONE_CENTRAL",
+      "name": {
+        "en": "Central Commercial Block",
+        "ur": "مرکزی تجارتی بلاک"
+      }
+    },
+    {
+      "code": "ZONE_NORTH",
+      "name": {
+        "en": "North Retail Sector",
+        "ur": "شمالی ریٹیل سیکٹر"
+      }
+    },
+    {
+      "code": "ZONE_SOUTH",
+      "name": {
+        "en": "South Retail Sector",
+        "ur": "جنوبی ریٹیل سیکٹر"
+      }
+    }
+  ],
+  "supportContact": {
+    "email": "onboarding@dukaanlink.com",
+    "hours": {
+      "en": "Mon - Sat, 9:00 AM - 6:00 PM",
+      "ur": "پیر تا ہفتہ، صبح 9:00 سے شام 6:00 بجے"
+    }
+  },
+  "paymentGateway": {
+    "provider": "unconfigured",
+    "instantConfirmationOnVerifiedPayment": true
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "home": {
+    "eyebrow": "Verified B2B Grocery Wholesale Trade",
+    "heroTitle": "Wholesale. Simplified.",
+    "heroSubtitle": "Direct bulk supply for neighborhood kiryana stores. Compare verified local wholesalers, check minimum order quantities, order in one place and pay on delivery.",
+    "ctaRetailer": "Register as Retailer",
+    "ctaSupplier": "Apply as Supplier",
+    "trustLine1": "Admin-verified local wholesalers",
+    "trustLine2": "Transparent unit pricing & MOQs",
+    "trustLine3": "Wholesaler accepts, you pay on delivery",
+    "heroCaptionTitle": "Structured local warehouse supply",
+    "heroCaptionSub": "Staples · Edible Oils · Pulses · Packaged FMCG",
+    "entryTitle": "Two dedicated workspaces, one transparent trade ledger",
+    "entrySubtitle": "Choose the trade account built for your side of the grocery supply chain.",
+    "retailerCardTitle": "Kiryana & Grocery Retailers",
+    "retailerCardBody": "Discover everyday staples across verified local suppliers, compare unit rates side by side, and place structured bulk replenishment orders.",
+    "retailerCardCta": "Open Retailer Account",
+    "wholesalerCardTitle": "Local Wholesalers & Distributors",
+    "wholesalerCardBody": "Publish approved SKUs with clear MOQs and live stock counts, accept or reject incoming orders, and manage fulfillment without phone chaos.",
+    "wholesalerCardCta": "Apply for Supplier Verification",
+    "howTitle": "How DukaanLink works",
+    "howSubtitle": "A clear, four-step wholesale procurement workflow from account verification to store delivery.",
+    "howSteps": [
+      {
+        "step": "01",
+        "title": "Create & verify your trade account",
+        "body": "Retailers register their store details. Wholesalers submit warehouse and trade documentation for Super Admin review."
+      },
+      {
+        "step": "02",
+        "title": "Compare wholesale offers & MOQs",
+        "body": "Browse standardized grocery categories, compare per-unit rates across verified suppliers, and confirm stock availability."
+      },
+      {
+        "step": "03",
+        "title": "Order, then pay on delivery",
+        "body": "Stock is held when you order. The wholesaler accepts it, delivers, and you pay on delivery."
+      },
+      {
+        "step": "04",
+        "title": "Track packing & dispatch",
+        "body": "Monitor fulfillment milestones from confirmed to packed, dispatched, and delivered in a permanent digital purchase ledger."
+      }
+    ],
+    "categoriesTitle": "Core grocery wholesale categories",
+    "categoriesSubtitle": "Standardized bulk pack units structured for everyday kiryana shelf replenishment.",
+    "categoriesCta": "Explore the full workflow",
+    "categories": [
+      {
+        "name": "Grains & Basmati Rice",
+        "units": "25 kg & 50 kg sacks",
+        "desc": "Super kernel, sella, and graded rice from verified grain wholesalers."
+      },
+      {
+        "name": "Cooking Oils & Ghee",
+        "units": "12 × 1L cartons & 16 kg tins",
+        "desc": "Fast-moving household edible oils and banaspati ghee in wholesale cases."
+      },
+      {
+        "name": "Pulses & Daal",
+        "units": "20 kg & 40 kg bulk bags",
+        "desc": "Cleaned chana, masoor, moong, and mash packed for retail turnover."
+      },
+      {
+        "name": "Flour & Sugar",
+        "units": "10 kg, 20 kg & 50 kg bags",
+        "desc": "High-frequency staple bags with clear minimum order quantities."
+      },
+      {
+        "name": "Tea, Dairy & Beverages",
+        "units": "Master cartons & retail trays",
+        "desc": "Packaged black tea, UHT milk cartons, and everyday shelf beverages."
+      },
+      {
+        "name": "Spices & Packaged Goods",
+        "units": "Dozen & half-carton packs",
+        "desc": "Branded masalas, salt, biscuits, and essential household goods."
+      }
+    ],
+    "benefitsTitle": "Built for operational clarity on both sides",
+    "benefitsSubtitle": "Every screen is engineered for real grocery margins, bulk pack math, and accountable dispatch.",
+    "retailerBenefitsTitle": "Benefits for Kiryana Retailers",
+    "retailerBenefits": [
+      "Side-by-side wholesale price and MOQ comparison across verified suppliers",
+      "Real-time stock availability before committing working capital",
+      "Order status updates from the wholesaler—no waiting for callbacks",
+      "Clean digital purchase history for faster weekly restocking"
+    ],
+    "wholesalerBenefitsTitle": "Benefits for Local Wholesalers",
+    "wholesalerBenefits": [
+      "Accept or reject each order before stock is committed",
+      "Atomic stock reservation protects inventory from overselling during checkout",
+      "Full control over per-SKU wholesale pricing, MOQ rules, and stock updates",
+      "Structured fulfillment queue from confirmed to packed, dispatched, and delivered"
+    ],
+    "trustTitle": "Verification, moderation & order integrity",
+    "trustSubtitle": "DukaanLink operates as a governed B2B marketplace—not an unverified classifieds board.",
+    "trustItems": [
+      {
+        "title": "Mandatory Supplier Verification",
+        "body": "Every wholesaler submits warehouse location and business credentials for manual Super Admin review before any listing goes live."
+      },
+      {
+        "title": "Catalogue Moderation",
+        "body": "Wholesale offers are moderated against standardized grocery categories and clear unit labels so retailers compare apples to apples."
+      },
+      {
+        "title": "Verified Online Settlement",
+        "body": "Stock is held the moment an order is placed and released if the wholesaler rejects it, so nothing is oversold."
+      }
+    ],
+    "ctaTitle": "Ready to join DukaanLink?",
+    "ctaBody": "Open a retailer procurement account, submit your wholesaler verification application, or contact our onboarding desk for market rollout details.",
+    "ctaPrimary": "Register as Retailer",
+    "ctaSecondary": "Apply as Supplier",
+    "ctaContact": "Contact Onboarding"
+  },
+  "howItWorks": {
+    "eyebrow": "Platform Workflow",
+    "title": "How wholesale trade works on DukaanLink",
+    "subtitle": "Structured roles, external market boundaries, and wholesaler-approved orders.",
+    "retailerHeading": "Retailer Procurement Flow",
+    "retailerSub": "Built for fast weekly store replenishment and transparent unit margins.",
+    "retailerSteps": [
+      {
+        "title": "1. Open your store account",
+        "body": "Provide your store name, commercial zone, delivery address, and contact number."
+      },
+      {
+        "title": "2. Compare verified wholesale offers",
+        "body": "Filter approved listings by grocery category, inspect unit rates and MOQs, and compare local wholesalers."
+      },
+      {
+        "title": "3. Place your order",
+        "body": "Check that your cart meets supplier MOQs. Stock is reserved as soon as you place the order. No payment upfront."
+      },
+      {
+        "title": "4. Instant confirmation & tracking",
+        "body": "Once the wholesaler accepts, track your order through packing, dispatch, and delivery, then pay on delivery."
+      }
+    ],
+    "wholesalerHeading": "Wholesaler Operations Flow",
+    "wholesalerSub": "Built for disciplined inventory control and verified B2B sales.",
+    "wholesalerSteps": [
+      {
+        "title": "1. Submit supplier application",
+        "body": "Apply with your distribution firm name, warehouse address, commercial zone, and trade license reference."
+      },
+      {
+        "title": "2. Complete Super Admin verification",
+        "body": "Once verified, publish wholesale offers with exact pack units, MOQs, and live stock counts for moderation."
+      },
+      {
+        "title": "3. Fulfill confirmed orders",
+        "body": "New orders land in your queue. Accept or reject them, then update status as stock is packed and dispatched."
+      },
+      {
+        "title": "4. Maintain clean trade records",
+        "body": "Audit delivered sales history and keep stock levels current so neighborhood retailers can reorder reliably."
+      }
+    ],
+    "governanceTitle": "Super Admin Governance & Dispute Handling",
+    "governanceBody": "Platform administrators verify every wholesaler, moderate product offers, monitor fulfillment health, and resolve trade complaints with a documented audit trail."
+  },
+  "about": {
+    "eyebrow": "About DukaanLink",
+    "title": "Modern wholesale infrastructure for independent grocery retail",
+    "p1": "Neighborhood kiryana stores supply daily essentials to households every day, yet restocking still relies on fragmented phone calls, unverified verbal quotes, and manual notebooks.",
+    "p2": "DukaanLink brings local wholesalers and kiryana retailers onto one disciplined B2B marketplace—combining transparent unit pricing, verified supplier profiles, wholesaler-approved orders, and bilingual English and Urdu accessibility.",
+    "marketCardTitle": "Active Launch Market Configuration",
+    "marketCardNote": "Market details are loaded dynamically from external configuration rather than hardcoded into the application.",
+    "principles": [
+      {
+        "title": "Honest, transparent pricing",
+        "body": "Every listing displays exact wholesale unit rates, pack sizes, and minimum order quantities up front."
+      },
+      {
+        "title": "Verified local trade only",
+        "body": "Suppliers are vetted before listing inventory, and accounts are scoped to a dedicated local commercial market."
+      },
+      {
+        "title": "Bilingual by design",
+        "body": "Full English (LTR) and Urdu (RTL) support ensures store owners and warehouse teams work comfortably in their preferred language."
+      }
+    ],
+    "ctaTitle": "Onboard your store or wholesale warehouse",
+    "ctaBody": "Create a retailer account directly, apply for wholesaler verification, or reach out to our market onboarding desk."
+  },
+  "contact": {
+    "eyebrow": "Trade Support & Onboarding",
+    "title": "Contact DukaanLink",
+    "subtitle": "Have questions about wholesaler verification, commercial market rollout, or onboarding your kiryana store? Send our team a message.",
+    "deskHours": "Support Hours",
+    "deskEmail": "Onboarding Email",
+    "deskMarket": "Configured Market",
+    "formTitle": "Send an inquiry",
+    "formSub": "Validated and recorded directly via the DukaanLink API.",
+    "errorTitle": "Could not send inquiry",
+    "successTitle": "Inquiry received",
+    "submit": "Submit Inquiry",
+    "fields": {
+      "fullName": "Full name",
+      "businessName": "Store or warehouse name",
+      "email": "Email address",
+      "phone": "Phone number",
+      "accountType": "Account type",
+      "message": "How can we help?"
+    },
+    "accountTypes": {
+      "retailer": "Kiryana / Grocery Retailer",
+      "wholesaler": "Local Wholesaler / Distributor",
+      "other": "General / Market Partnership"
+    }
+  },
+  "marketplace": {
+    "announcement": "Verified local wholesale grocery marketplace · Transparent MOQs · Pay on delivery",
+    "sellLink": "Sell on DukaanLink",
+    "searchPlaceholder": "Search wholesale groceries, brands, or suppliers",
+    "allProducts": "All Products",
+    "browseMarketplace": "Browse Catalogue",
+    "featuredProductsTitle": "Wholesale Grocery Catalogue",
+    "featuredProductsSub": "Live approved offers from verified distributors in your local market",
+    "viewAllProducts": "Shop all wholesale products",
+    "verifiedSuppliersTitle": "Verified Local Distributors",
+    "verifiedSuppliersSub": "Approved wholesale firms supplying kiryana stores in the active market",
+    "viewSupplierCatalogue": "View wholesale catalogue",
+    "emptyProductsTitle": "Wholesale catalogue is onboarding in this market",
+    "emptyProductsBody": "Verified local distributors are currently listing their bulk grocery inventory. Create a retailer account to access live wholesale rates as offers go live, or apply as a verified wholesaler.",
+    "emptySuppliersTitle": "Verified wholesalers are onboarding",
+    "emptySuppliersBody": "Every wholesaler completes Super Admin business verification before publishing active stock.",
+    "signInToOrder": "Sign in as a retailer to add to cart",
+    "filtersHeading": "Filter Catalogue",
+    "resultsCount": "{{count}} wholesale products",
+    "activeFilters": "Active filters",
+    "compareRuleTitle": "Exact pack-size comparison",
+    "compareRuleBody": "All offers below match exact variant ({{variant}}) and pack size ({{packSize}}), sorted by lowest wholesale price.",
+    "supplierBannerOffers": "{{count}} active offers",
+    "supplierContactLabel": "Authorized Contact",
+    "supplierWarehouseLabel": "Warehouse Location",
+    "saveSupplier": "Save Supplier",
+    "backToCatalogue": "Back to Catalogue",
+    "addToCartSuccess": "Item added to your wholesale cart.",
+    "add": "Add",
+    "supplierCol": "Supplier",
+    "verificationCol": "Verification",
+    "packCol": "Unit / Pack Size",
+    "priceCol": "Wholesale Price",
+    "availableCol": "Available Qty",
+    "updatedCol": "Last Updated",
+    "orderQtyCol": "Order Qty & Cart",
+    "availableCount": "{{count}} available"
+  }
+}

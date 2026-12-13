@@ -1,0 +1,211 @@
+@import './styles/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Grid/flex items default to min-width:auto and fieldsets to min-content, which lets a
+     long word or table push a page wider than a 320px phone. Let them shrink instead. */
+  .grid > *,
+  fieldset {
+    min-width: 0;
+  }
+
+  html {
+    font-family: var(--dl-font-sans);
+    font-feature-settings: 'cv11', 'ss01', 'ss03';
+    background-color: var(--dl-bg-primary);
+    color: var(--dl-ink-primary);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  html[lang='ur'] {
+    font-family: 'Noto Sans Arabic', 'Inter', system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--dl-font-display);
+    letter-spacing: -0.02em;
+    color: var(--dl-ink-primary);
+  }
+
+  html[lang='ur'] h1 {
+    font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', serif;
+    letter-spacing: 0;
+    line-height: 1.8;
+  }
+
+  html[lang='ur'] h2,
+  html[lang='ur'] h3,
+  html[lang='ur'] h4 {
+    font-family: 'Noto Sans Arabic', 'Inter', sans-serif;
+    letter-spacing: 0;
+    line-height: 1.45;
+  }
+
+  ::selection {
+    background: #e6d3b3;
+    color: #242424;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--dl-charcoal);
+    outline-offset: 2px;
+  }
+
+  select {
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+    background-image: none !important;
+  }
+
+  select::picker-icon {
+    display: none;
+  }
+
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+}
+
+@layer components {
+  /* Editorial page container */
+  .dl-container {
+    @apply mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-10;
+  }
+
+  /* Small editorial label */
+  .dl-eyebrow {
+    @apply text-[11px] font-medium uppercase tracking-[0.12em] text-ink-400;
+  }
+
+  .dl-display {
+    @apply font-display font-light tracking-[-0.035em] text-ink;
+  }
+
+  .dl-section-title {
+    @apply font-display text-2xl font-normal tracking-[-0.025em] text-ink sm:text-[28px];
+  }
+
+  .dl-link {
+    @apply underline decoration-line underline-offset-4 transition-colors duration-250 hover:decoration-ink;
+  }
+
+  .dl-hairline {
+    @apply border-line;
+  }
+
+  /* Shimmer skeleton */
+  .dl-skeleton {
+    background: linear-gradient(90deg, #efefec 0px, #f6f6f4 120px, #efefec 240px);
+    background-size: 800px 100%;
+    @apply animate-shimmer;
+  }
+
+  /* Scroll reveal (driven by useReveal / <Reveal>) */
+  .dl-reveal {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition:
+      opacity 700ms var(--dl-ease),
+      transform 700ms var(--dl-ease);
+    transition-delay: var(--dl-delay, 0ms);
+  }
+
+  .dl-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Product image reveal: soft clip + settle */
+  .dl-img-reveal {
+    opacity: 0;
+    transform: scale(1.04);
+    transition:
+      opacity 600ms var(--dl-ease),
+      transform 900ms var(--dl-ease);
+  }
+
+  .dl-img-reveal.is-loaded {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  .dl-scrollbar-none {
+    scrollbar-width: none;
+  }
+
+  .dl-scrollbar-none::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.ltr-isolate {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .dl-reveal,
+  .dl-img-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Printing an order summary: show only the invoice sheet, edge to edge. */
+@media print {
+  @page {
+    margin: 14mm;
+  }
+  body * {
+    visibility: hidden;
+  }
+  .dl-print,
+  .dl-print * {
+    visibility: visible;
+  }
+  .dl-print {
+    position: absolute;
+    inset: 0 0 auto 0;
+    max-width: none;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+  }
+  .no-print {
+    display: none !important;
+  }
+}

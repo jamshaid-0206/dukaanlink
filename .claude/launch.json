@@ -1,0 +1,26 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "api-preview",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-Command",
+        "$env:MONGODB_URI='mongodb://127.0.0.1:27017/dukaanlink_preview'; $env:PORT='5001'; npm.cmd -w @dukaanlink/api run dev"
+      ],
+      "port": 5001,
+      "autoPort": false
+    },
+    {
+      "name": "web",
+      "runtimeExecutable": "powershell",
+      "runtimeArgs": [
+        "-NoProfile",
+        "-Command",
+        "$env:API_PROXY_TARGET='http://localhost:5001'; npm.cmd -w @dukaanlink/web run dev"
+      ],
+      "port": 5173
+    }
+  ]
+}

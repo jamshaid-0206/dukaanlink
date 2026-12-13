@@ -1,0 +1,37 @@
+{
+  "fields": {
+    "fullNameRequired": "Full name is required (minimum 2 characters).",
+    "emailInvalid": "Enter a valid business email address.",
+    "passwordMin": "Password must be at least 8 characters.",
+    "passwordRequired": "Enter your password.",
+    "passwordMismatch": "Passwords do not match.",
+    "storeNameRequired": "Store name is required.",
+    "firmNameRequired": "Warehouse or firm name is required.",
+    "cityRequired": "City is required.",
+    "phoneInvalid": "Enter a valid phone number.",
+    "messageMin": "Please enter at least 10 characters.",
+    "tokenInvalid": "Enter a valid reset token."
+  },
+  "apiErrors": {
+    "NETWORK_ERROR": "Unable to reach the DukaanLink API server. Please check your connection.",
+    "RATE_LIMITED": "Too many requests. Please wait a few minutes and try again.",
+    "VALIDATION_ERROR": "Please correct the highlighted fields.",
+    "EMAIL_EXISTS": "An account with this email address already exists.",
+    "INVALID_CREDENTIALS": "Invalid email or password.",
+    "ACCOUNT_LOCKED": "Account temporarily locked after repeated failed login attempts. Try again in 15 minutes or reset your password.",
+    "ACCOUNT_SUSPENDED": "This account has been suspended. Please contact DukaanLink support.",
+    "FORBIDDEN_ROLE": "You do not have permission to perform this action.",
+    "WHOLESALER_NOT_VERIFIED": "Your wholesaler account must be verified by a Super Admin before publishing offers.",
+    "PROFILE_INCOMPLETE": "Please complete your store business profile before checkout.",
+    "MOQ_NOT_MET": "Quantity does not meet the supplier's minimum order quantity (MOQ).",
+    "INSUFFICIENT_STOCK": "Requested quantity exceeds available supplier stock.",
+    "PRICE_CHANGED": "Wholesale price changed since you added this item. Please review updated totals.",
+    "OFFER_DISABLED": "This supplier offer is no longer active.",
+    "SUPPLIER_SUSPENDED": "This supplier is currently suspended and cannot accept orders.",
+    "MULTI_SUPPLIER_CART": "Please checkout one wholesaler at a time.",
+    "STOCK_BELOW_RESERVED": "Stock cannot be reduced below units currently reserved in checkout.",
+    "INVALID_RESET_TOKEN": "Password reset token is invalid or has expired.",
+    "INVALID_VERIFICATION_CODE": "Verification code is invalid or expired.",
+    "UNKNOWN_ERROR": "An unexpected error occurred. Please try again."
+  }
+}
